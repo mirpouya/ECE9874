@@ -1,0 +1,10 @@
+from nuscenes import NuScenes
+nusc = NuScenes(version='v1.0-mini', dataroot='/home/pouya/Desktop/LightEMMA/nuscenes', verbose=False)
+for scene in nusc.scene:
+    print(f"{scene['name']}: {scene['description']}")
+
+
+
+scene-0553: Wait at intersection, bicycle, large truck, peds crossing crosswalk, ped with stroller
+scene-0757: Arrive at busy intersection, bus, wait at intersection, bicycle, peds
+scene-1100: Night, peds in sidewalk, peds cross crosswalk, scooter, PMD, difficult lighting

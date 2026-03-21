@@ -48,10 +48,17 @@ class ModelHandler:
             else:
                 raise ValueError("Unsupported Qwen model, please try again.")
                 
+            # self.model_instance = Qwen2_5_VLForConditionalGeneration.from_pretrained(
+            #     model_path, 
+            #     torch_dtype=torch.bfloat16, 
+            #     device_map="auto",
+            #     token=self.hf_token
+            # )
             self.model_instance = Qwen2_5_VLForConditionalGeneration.from_pretrained(
                 model_path, 
                 torch_dtype=torch.bfloat16, 
                 device_map="auto",
+                load_in_4bit=True,
                 token=self.hf_token
             )
             self.processor = AutoProcessor.from_pretrained(model_path, token=self.hf_token)

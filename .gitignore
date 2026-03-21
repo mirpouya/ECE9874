@@ -17,6 +17,7 @@ outputs/
 logs/
 
 # Models / checkpoints
+models/
 *.pth
 *.pt
 *.ckpt

@@ -1,0 +1,27 @@
+1.  do research and find github repos about 
+    physical and naturalistic attacks on autonomous driving VLMs
+
+2. implement top 5 most well established attacks (inference first, training/fine tuning next) attacks
+    on the selected set of VLMs to evaluate the vulnerability - VISUALIZATION IS NECESSARY
+
+3. based oon the feedback in step 2, and the discovered approaches in step 1, implement naturalistic physical
+    attacks on our VLMs -  VISUALIZATION IS NECESSARY
+
+4. implement a systematic attack method on the existing VLMs to degrade their robustness and accuracy
+    - the novelty - new set of attacks working on the existing VLMs
+
+5. making the models robust against these attacks
+
+
+
+meanwhile: presentation - max 15 slides (50 sec on each slide)
+
+                1. introduction to the problem / problem statement - 1 slide
+                2. Lightemma, the framework we are using , why we are using it, the dataset - 1 slide
+                3. literature review, what has been accomplished so far - 1 slide
+                4. what we want to do (step 2, step 1, step 3, step 4) - 1 to 2 slides
+                    4.1.  what is pysical naturalistic attacks (right after step 1), 
+                          why it is important - 1 slide 
+                5. what we have implemented and our results in the step 2 - 2 to 3 slides
+                6. limitations and drawbacks - 1 page
+                7. future steps - 1 page
