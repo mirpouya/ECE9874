@@ -1,1 +1,51 @@
-__pycache__
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data / datasets
+nuscenes/
+*.tgz
+*.zip
+*.tar
+*.gz
+
+# Results / outputs
+results/
+outputs/
+logs/
+
+# Models / checkpoints
+*.pth
+*.pt
+*.ckpt
+weights/
+
+# Temporary / debug
+*.tmp
+*.log
+
+# Generated media (optional)
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Documents (optional)
+*.pdf
